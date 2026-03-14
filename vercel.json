@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "api/*.py": { "runtime": "python3.11" }
+  },
+  "routes": [
+    { "src": "/api/face-check", "dest": "api/face_check.py" }
+  ]
+}
